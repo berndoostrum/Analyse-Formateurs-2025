@@ -1,4 +1,4 @@
-# AI-Simulatie: Wat Komt D66-CDA Met Na 3 Weken Formatie?
+# AI-Simulatie: Waarmee Komt D66-CDA Na 3 Weken Formatie?
 
 **Een experiment: kan AI voorspellen waar formatiegesprekken toe leiden?**
 
@@ -10,7 +10,7 @@ Dit is een **AI-simulatie van de D66-CDA informatiefase** (12 november - 9 decem
 
 Ik heb AI-agents gemaakt van Rob Jetten, Henri Bontenbal, Sybrand Buma, Dilan Yeşilgöz en Jesse Klaver - gebaseerd op hun persoonlijkheidsprofielen, verkiezingsprogramma's en onderhandelingsstijlen. Vervolgens heb ik de AI 3 weken formatiegesprekken laten simuleren.
 
-**De vraag:** Waar komen D66 en CDA mee na 3 weken vergaderen? Welke "positieve agenda" presenteren ze aan de Tweede Kamer?
+**De vraag:** Waarmee komen D66 en CDA na 3 weken vergaderen? Welke "positieve agenda" presenteren ze aan de Tweede Kamer?
 
 ---
 
@@ -25,10 +25,10 @@ Ik heb AI-agents gemaakt van Rob Jetten, Henri Bontenbal, Sybrand Buma, Dilan Ye
 - Oplossing: minderheidskabinet met per thema andere partners (JA21/BBB op migratie, GL-PvdA op klimaat)
 
 **Belangrijkste compromissen:**
-- Klimaat: 57,5% CO2-reductie (tussen D66's 60% en VVD's 55%)
-- Stikstof: 45% reductie via innovatie + vrijwillige opkoop
-- Basisbeurs: volledig terug + OV-gratis studenten
-- Woningbouw: 900.000 woningen via hybrid-model
+- **Klimaat:** 57,5% minder CO2-uitstoot in 2030 (compromis tussen D66's 60% en VVD's 55%)
+- **Stikstof:** 45% minder stikstofuitstoot in 2030 via innovatie + vrijwillige opkoop boeren
+- **Basisbeurs:** volledig terug + OV-kaart gratis voor studenten
+- **Woningbouw:** 900.000 woningen in 10 jaar via hybrid-model
 
 **Grootste risico:** Eerste Kamer heeft kabinet slechts 20 zetels (18 te kort!) - zeer fragiel.
 
@@ -70,11 +70,11 @@ Ik heb de échte verkiezingsprogramma's gedownload:
 ### Stap 3: Formatie-Context Verzamelen
 
 - Koolmees-rapport (adviseerde D66-CDA "positieve agenda")
-- VVD-blokkade GL-PvdA (Yeşilgöz expliciet gezegd)
-- Wijers-incident ("feeks" uitspraak)
+- VVD-blokkade GL-PvdA (Yeşilgöz heeft dit expliciet gezegd)
+- Wijers-incident ("feeks"-uitspraak)
 - Eerste Kamer-samenstelling (GL-PvdA 14, BBB 13)
 
-📁 **Zie:** `formatie/` en `.context/QUICK_REFERENCE.md`
+📁 **Zie:** `formatie/`
 
 ### Stap 4: AI-Simulatie Draaien (3 Weken)
 
@@ -221,7 +221,7 @@ De simulatie benadrukt constant: **20 zetels EK is te weinig** (18 te kort voor 
 
 BBB (13 zetels) en GL-PvdA (14 zetels) bepalen of wetten worden aangenomen.
 
-**Voorspelling:** Kabinet valt in februari 2028 op stikstof-crisis (gedwongen opkoop boeren).
+**Voorspelling:** Kabinet valt in februari 2028 tijdens een stikstof-crisis (gedwongen opkoop boeren).
 
 ---
 
@@ -237,22 +237,22 @@ BBB (13 zetels) en GL-PvdA (14 zetels) bepalen of wetten worden aangenomen.
 ✅ GL-PvdA weigert formele gedoogsteun (Klaver's trauma Rutte II)
 
 ### Wat Minder Zeker Is:
-⚠️ Exacte cijfers (57,5% klimaat, 45% stikstof, 900K woningen)
-⚠️ Jetten-Bontenbal persoonlijke klik (plausibel maar niet gegarandeerd)
-⚠️ Kabinet-levensduur 12-24 maanden (kan langer of korter)
+⚠️ Exacte cijfers (57,5% klimaat, 45% stikstof, 900.000 woningen)
+⚠️ Persoonlijke klik tussen Jetten en Bontenbal (plausibel maar niet gegarandeerd)
+⚠️ Kabinet-levensduur van 12-24 maanden (kan langer of korter)
 
 ### Wat Ontbreekt:
 ❌ Externe schokken (economische crisis, internationale gebeurtenissen)
 ❌ Persoonlijke incidenten (schandalen, ziektes)
-❌ Media-dynamiek (hoe berichten publieke opinie beïnvloeden)
-❌ Fractie-rebellie (D66-links, CDA-boeren, VVD-rechts kan afwijken van leiders)
+❌ Media-dynamiek (hoe berichtgeving de publieke opinie beïnvloedt)
+❌ Fractie-rebellie (D66-linkervleugel, CDA-boerenvleugel, VVD-rechtervleugel kan afwijken van de leiders)
 
 ---
 
 ## 📰 Voor Journalisten: Story Angles
 
 ### Angle 1: "AI Voorspelt Minderheidskabinet - Klopt Het?"
-**Focus:** Vergelijk AI-voorspelling met échte uitkomst (9 december)
+**Focus:** Vergelijk de AI-voorspelling met de echte uitkomst (9 december)
 **Quotes uit simulatie:** Buma: "Mijn eerlijke inschatting: 1 tot 2 jaar levensduur"
 
 ### Angle 2: "Bontenbal De Onverwachte Held"
@@ -268,8 +268,8 @@ BBB (13 zetels) en GL-PvdA (14 zetels) bepalen of wetten worden aangenomen.
 **Simulatie parameter:** Flexibility 20/100 (extreem laag)
 
 ### Angle 5: "Eerste Kamer-Nachtmerrie: 20 Zetels Is Te Weinig"
-**Focus:** BBB (13) en GL-PvdA (14) bepalen of wetten worden aangenomen
-**Voorspelling:** Kabinet valt februari 2028 op stikstof
+**Focus:** BBB (13) en GL-PvdA (14) bepalen welke wetten worden aangenomen
+**Voorspelling:** Kabinet valt in februari 2028 tijdens een stikstof-crisis
 
 ### Angle 6: "Hoe Werkt AI-Simulatie Formatiegesprekken?"
 **Focus:** Technische uitleg persoonlijkheidsprofielen, onderhandelingsparameters
@@ -299,7 +299,7 @@ BBB (13 zetels) en GL-PvdA (14 zetels) bepalen of wetten worden aangenomen.
 >
 > **Uitkomst:** Minderheidskabinet D66-CDA-VVD (66 zetels) met wisselende meerderheden. Klimaat 57,5%, stikstof 45%, basisbeurs volledig terug. Zeer fragiel door Eerste Kamer (20 zetels, 18 te kort).
 >
-> **Interessant:** Dit kan achteraf gecheck worden (échte "Positieve Agenda" komt 9 december).
+> **Interessant:** Dit kan achteraf worden gecheckt (de echte "Positieve Agenda" komt 9 december).
 >
 > Volledige simulatie (transcripten, analyses, profielen): [GitHub link]
 >
@@ -314,11 +314,11 @@ BBB (13 zetels) en GL-PvdA (14 zetels) bepalen of wetten worden aangenomen.
 
 **Voor politicologen/bestuurskundigen:**
 
-**Hypothesen te testen:**
+**Te testen hypothesen:**
 1. Persoonlijkheidsparameters (Big Five) voorspellen onderhandelingsgedrag
-2. Minderheidskabinetten levensvatbaar in gefragmenteerd landschap (17 partijen)
-3. Eerste Kamer-samenstelling determineert kabinet-stabiliteit meer dan Tweede Kamer
-4. "Geduld als wapen"-strategie effectief voor kleine oppositiepartijen
+2. Minderheidskabinetten zijn levensvatbaar in een gefragmenteerd landschap (17 partijen)
+3. De Eerste Kamer-samenstelling bepaalt de kabinet-stabiliteit meer dan de Tweede Kamer
+4. De "geduld als wapen"-strategie is effectief voor kleine oppositiepartijen
 
 **Data beschikbaar:**
 - 6 gedetailleerde persoonlijkheidsprofielen (JSON parameters)
@@ -332,9 +332,9 @@ BBB (13 zetels) en GL-PvdA (14 zetels) bepalen of wetten worden aangenomen.
 
 ## 🚀 Volgende Stappen
 
-**9 december 2025:** Échte "Positieve Agenda" D66-CDA wordt gepresenteerd
+**9 december 2025:** De echte "Positieve Agenda" van D66-CDA wordt gepresenteerd
 
-**Daarna:** Vergelijking AI-voorspelling vs werkelijkheid
+**Daarna:** Vergelijking van AI-voorspelling met werkelijkheid
 - Kwam er minderheidskabinet? ✅/❌
 - VVD erbij, GL-PvdA eruit? ✅/❌
 - Klimaat tussen 55-60%? ✅/❌
@@ -342,9 +342,9 @@ BBB (13 zetels) en GL-PvdA (14 zetels) bepalen of wetten worden aangenomen.
 - Klaver weigert formele gedoogsteun? ✅/❌
 
 **Mogelijke vervolg-experimenten:**
-1. Simuleer volledige kabinet-formatie (ministers werven, kabinet-akkoord schrijven)
-2. Simuleer eerste 6 maanden kabinet (wetten, crises, EK-blokkades)
-3. Voorspel wanneer kabinet valt (stikstof 2028?)
+1. Simuleer de volledige kabinet-formatie (ministers werven, kabinet-akkoord schrijven)
+2. Simuleer de eerste 6 maanden van het kabinet (wetten, crises, EK-blokkades)
+3. Voorspel wanneer het kabinet valt (stikstof 2028?)
 
 ---
 
@@ -352,10 +352,10 @@ BBB (13 zetels) en GL-PvdA (14 zetels) bepalen of wetten worden aangenomen.
 
 **Dit project is open source en gratis te gebruiken voor:**
 - Journalistiek (artikelen, items, analyses)
-- Academisch onderzoek (politicologie, AI, bestuurskundige)
-- Educatief (onderwijs, debatclubs, simulaties)
+- Academisch onderzoek (politicologie, AI, bestuurskunde)
+- Educatieve doeleinden (onderwijs, debatclubs, simulaties)
 
-**Voorwaarde:** Vermeld bron bij gebruik.
+**Voorwaarde:** Vermeld de bron bij gebruik.
 
 **Alle politieke standpunten zijn gebaseerd op publiek beschikbare bronnen:**
 - Verkiezingsprogramma's (officiële PDFs)
