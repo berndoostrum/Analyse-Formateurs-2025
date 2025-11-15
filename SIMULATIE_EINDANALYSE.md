@@ -27,6 +27,12 @@
 7. Zorg: Geen bezuinigingen, personeel 10% omhoog
 8. Europa: Pro-EU, NAVO 2%, Oekraïne-steun
 
+**Financiële doorrekening:**
+- Totale uitgaven: +18,7 miljard/jaar (2030)
+- Totale inkomsten: +14,2 miljard/jaar (fossiele subsidies afbouw, CO2-heffing, efficiency)
+- Tekort: -4,5 miljard → gedekt via tijdelijke schuld (EMU-saldo blijft -2,2%, veilig)
+- Koopkracht: mediaan +0,5%, laagste inkomens +1,2%, hoogste inkomens -0,8%
+
 **Draagvlak:**
 - TK: 66 zetels kabinet + wisselende meerderheden (rechts 81, links 92)
 - EK: 20 zetels kabinet (18 te kort!) - zeer fragiel

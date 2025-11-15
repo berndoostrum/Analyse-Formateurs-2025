@@ -23,6 +23,7 @@
 | **Stikstof** | 45% reductie via innovatie + vrijwillig |
 | **Basisbeurs** | Volledig terug + OV-gratis studenten |
 | **Woningbouw** | 900.000 woningen in 10 jaar |
+| **Financiering** | +18,7 mld uitgaven, +14,2 mld inkomsten, -4,5 mld tekort |
 | **GL-PvdA rol** | BUITEN kabinet, case-by-case steun |
 | **Levensduur** | 12-24 maanden (fragiel) |
 | **Val-moment** | Februari 2028 (stikstof-crisis) |

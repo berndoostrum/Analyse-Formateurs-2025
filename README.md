@@ -29,6 +29,7 @@ Ik heb AI-agents gemaakt van Rob Jetten, Henri Bontenbal, Sybrand Buma, Dilan Ye
 - **Stikstof:** 45% minder stikstofuitstoot in 2030 via innovatie + vrijwillige opkoop boeren
 - **Basisbeurs:** volledig terug + OV-kaart gratis voor studenten
 - **Woningbouw:** 900.000 woningen in 10 jaar via hybrid-model
+- **Financiering:** +18,7 mld uitgaven, +14,2 mld inkomsten, -4,5 mld tekort (via tijdelijke schuld)
 
 **Grootste risico:** Eerste Kamer heeft kabinet slechts 20 zetels (18 te kort!) - zeer fragiel.
 

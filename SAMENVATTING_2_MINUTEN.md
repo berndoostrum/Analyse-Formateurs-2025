@@ -40,6 +40,7 @@ Vervolgens liet ik AI 3 weken vergaderen simuleren, meeting voor meeting.
 | **Stikstof** | 45% reductie via innovatie + vrijwillige opkoop, gedwongen mogelijk 2028 |
 | **Basisbeurs** | Volledig terug + OV-gratis voor studenten |
 | **Woningbouw** | 900.000 woningen in 10 jaar (hybrid-model) |
+| **Financiering** | +18,7 mld uitgaven, +14,2 mld inkomsten, -4,5 mld tekort (via tijdelijke schuld) |
 | **GL-PvdA** | BUITEN kabinet, maar geeft case-by-case steun (Klaver weigert formele gedoogsteun) |
 | **Eerste Kamer** | 20 zetels (18 te kort!) = zeer fragiel |
 | **Levensduur** | 12-24 maanden, valt waarschijnlijk februari 2028 op stikstof-crisis |

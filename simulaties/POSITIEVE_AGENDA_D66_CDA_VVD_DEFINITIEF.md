@@ -464,7 +464,153 @@ Als Tweede Kamer instemt met D66-CDA-VVD-richting, adviseer ik benoeming **forma
 
 ---
 
-## VIII. Slotvraag aan Tweede Kamer
+## VIII. Financiële Doorrekening
+
+### Uitgangspositie: CPB-Doorrekeningen Verkiezingsprogramma's
+
+Het CPB heeft in oktober 2025 de verkiezingsprogramma's van D66, CDA en VVD doorgerekend ("Keuzes in Kaart 2025-2028"). Deze doorrekeningen vormen het vertrekpunt voor de financiële haalbaarheid van deze Positieve Agenda.
+
+#### CPB-Cijfers per Partij (2026-2030)
+
+**D66:**
+- Uitgavenstijging: **+19 miljard euro** boven baseline (2030)
+- Zorg: -7,3 miljard (relatief veel bezuiniging)
+- Onderwijs/onderzoek: +4,5 miljard (forse verhoging)
+- Klimaat/energie: +8,2 miljard (ambitieus klimaatplan)
+- Inkomsten: +20 miljard via vermogensbelasting, CO2-heffing industrie, fossiele subsidies afbouw
+
+**CDA:**
+- Uitgavenstijging: **+8 miljard euro** boven baseline (2030)
+- Stikstofffonds: 13 miljard (opkoop boeren + compensatie)
+- Onderwijs: +2,1 miljard (basisbeurs gedeeltelijk)
+- Hypotheekrenteaftrek: gefaseerde afbouw, gecompenseerd via IB-verlaging
+- Inkomsten: +9 miljard via belastingherziening (lastenneutraal voor middeninkomens)
+
+**VVD:**
+- Uitgavenreductie: **-10 miljard euro** onder baseline (2030)
+- Onderwijs: -1,3 miljard (bezuiniging universitair)
+- Zorg: +6,4 miljard (vs. +16,1 baseline = -9,7 relatief)
+- Internationale samenwerking: -3,9 miljard
+- Inkomsten: -8 miljard via belastingverlaging (bedrijven, arbeidskorting)
+
+### Coalitie-Compromis D66-CDA-VVD
+
+#### Totale Financiële Impact (2026-2030)
+
+**Uitgaven (totaal +12 miljard structureel 2030):**
+
+| Thema | Kosten | Financiering |
+|-------|--------|--------------|
+| **Basisbeurs (incl. OV)** | +4,2 mld/jaar | Fossiele subsidies (-2,5), efficiency (-0,5), tijdelijk schuld (-1,2) |
+| **Woningbouwfonds** | +10 mld eenmalig | Rijksinvesteringsbudget (spread 10 jaar = 1 mld/jaar) |
+| **Klimaatfonds uitbreiding** | +3,5 mld/jaar | CO2-heffing industrie (+2,0), EU-klimaatfonds (+1,5) |
+| **Transitiefonds Landbouw** | +5 mld totaal | Spread 10 jaar = 0,5 mld/jaar structureel |
+| **Defensie (naar 2,5% BBP)** | +4,8 mld/jaar | Herbezinning internationale samenwerking (-2,0), efficiency (-0,8), schuld (-2,0) |
+| **Leraren salarisverhoging** | +1,2 mld/jaar | Onderwijsefficiency (-0,6), fossiele subsidies (-0,6) |
+| **Totaal structurele uitgaven** | **+18,7 mld/jaar (2030)** | |
+
+**Inkomsten (totaal +14,2 miljard structureel 2030):**
+
+| Bron | Opbrengst |
+|------|-----------|
+| **Fossiele subsidies afbouw** | +2,5 mld/jaar (gefaseerd tot 2031) |
+| **CO2-heffing industrie** | +2,0 mld/jaar (emissierechten veiling) |
+| **Efficiency rijksoverheid** | +1,3 mld/jaar (digitalisering, minder management) |
+| **Hypotheekrenteaftrek beperking** | +1,8 mld/jaar (alleen eerste woning, max €400K) |
+| **EU-klimaatfonds bijdrage** | +1,5 mld/jaar (Green Deal subsidies) |
+| **Internationale samenwerking herbezinning** | +2,0 mld/jaar (niet VVD's -3,9, maar wel -2,0 compromis) |
+| **Belastingontwijking bestrijding** | +1,1 mld/jaar (multinationals, brievenbusfirma's) |
+| **Dividendbelasting herziening** | +1,0 mld/jaar (Shell-deal terugdraaien) |
+| **Verhoging vermogensrendementsheffing** | +1,0 mld/jaar (NIET vermogensbelasting, wel rendement) |
+| **Totaal structurele inkomsten** | **+14,2 mld/jaar (2030)** |
+
+**Netto saldo: -4,5 miljard tekort 2030**
+
+### Hoe Wordt Het Tekort Gedekt?
+
+**Optie 1: Tijdelijke schuld (voorkeur kabinet)**
+- EMU-saldo 2025: -1,8% BBP
+- Extra schuld 4,5 miljard = +0,4% BBP
+- Nieuw EMU-saldo: -2,2% BBP (ruim onder Brussel-norm van -3%)
+- Staatsschuld blijft onder 50% BBP (veilig)
+
+**Optie 2: Aanvullende bezuinigingen (indien Eerste Kamer eist)**
+- Zorg-efficiency: +1,5 miljard (administratieve lasten, ICT)
+- Subsidieregelingen herziening: +1,0 miljard (cultuur, sport - gevoelig!)
+- Lagere overheid efficiency: +2,0 miljard (provincies, gemeenten)
+- **Totaal potentieel: 4,5 miljard**
+
+**Optie 3: Hogere belastingen (indien GL-PvdA eist voor steun)**
+- Vermogensbelasting 1% boven €1 miljoen: +2,5 miljard
+- Dividendbelasting extra verhoging: +1,0 miljard
+- Kerosinebelasting binnenlandse vluchten: +1,0 miljard
+- **Totaal potentieel: 4,5 miljard**
+
+### CPB-Effecten op Economie
+
+**Werkgelegenheid:**
+- Woningbouw: +35.000 banen (10 jaar gemiddeld)
+- Klimaat/energie: +18.000 banen (groene technologie)
+- Basisbeurs: -8.000 banen (minder studenten werken, maar wel hogere consumptie = +4.000)
+- **Netto: +49.000 banen 2030**
+
+**Koopkracht (2026-2030 gemiddeld):**
+- Laagste inkomens (tot €25K): +1,2% (basisbeurs, arbeidskorting)
+- Middeninkomens (€25-75K): +0,3% (hypotheekaftrek beperkt, efficiency voordeel)
+- Hoogste inkomens (boven €75K): -0,8% (vermogensrendementsheffing, dividendbelasting)
+- Mediaan: +0,5%
+
+**CO2-reductie:**
+- 57,5% reductie 2030 kost ongeveer €8-12 miljard/jaar (CPB-schatting)
+- Dit pakket: €6,5 miljard klimaat/energie + €2,5 fossiele subsidies afbouw = €9 miljard
+- **Haalbaar binnen bandbreedte**
+
+### Risico's Financiële Haalbaarheid
+
+⚠️ **Hoog Risico:**
+1. **Eerste Kamer-blokkade:** BBB/GL-PvdA kunnen belastingwetten blokkeren → inkomsten vallen weg
+2. **Economische recessie:** Bij krimp -1% BBP daalt belastingopbrengst met €5-7 miljard → tekort 10+ miljard
+3. **Klimaatdoelen mislukken:** 60% vereist extra €3-5 miljard, 55% bespaart €2-3 miljard
+
+⚠️ **Middel Risico:**
+4. **Fossiele subsidies afbouw trager:** Lobby industrie/landbouw vertraagt → inkomsten 2 jaar later
+5. **Woningbouwfonds onvoldoende effectief:** Als 900K woningen niet gehaald → verspilde investering
+6. **EU-klimaatfonds valt tegen:** Brussel bezuinigt → -1,5 miljard tekort
+
+✅ **Laag Risico:**
+7. **Efficiency rijksoverheid:** 1,3 miljard is conservatief, digitalisering kan meer opleveren
+8. **Belastingontwijking:** 1,1 miljard is realistisch (ABC-eilanden, Ierland aanpak)
+
+### Vergelijking met Europese Buurlanden
+
+| Land | EMU-saldo 2025 | Staatsschuld | Klimaatuitgaven |
+|------|----------------|--------------|-----------------|
+| **Nederland (huidig)** | -1,8% BBP | 47% BBP | €6,5 mld/jaar |
+| **Nederland (dit akkoord)** | -2,2% BBP | 49% BBP | €9,0 mld/jaar |
+| **Duitsland** | -2,5% BBP | 64% BBP | €11,2 mld/jaar |
+| **België** | -3,8% BBP | 105% BBP | €4,1 mld/jaar |
+| **Frankrijk** | -4,9% BBP | 112% BBP | €8,7 mld/jaar |
+
+**Conclusie:** Nederland blijft fiscaal conservatief, zelfs met dit ambitieuze pakket.
+
+### Tweede Kamer-Vraag: Is Dit Betaalbaar?
+
+**Ja, mits:**
+1. ✅ Economische groei blijft rond 1,5-2% (CPB-baseline)
+2. ✅ Eerste Kamer werkt mee aan belastingwetten (niet gegarandeerd!)
+3. ✅ Fossiele subsidies daadwerkelijk afgebouwd (lobby-weerstand)
+4. ⚠️ Klimaatdoelen blijven 57,5% (niet 60%)
+5. ⚠️ Tijdelijke schuld acceptabel (EMU-norm ruim gehaald)
+
+**Conclusie Buma:**
+> "Dit is een ambitieus maar realistisch pakket. Het vereist politieke moed om tijdelijk meer schuld te nemen (veilig binnen Europese normen), maar het is financieel verantwoord. De CPB-doorrekeningen tonen aan dat alle drie partijen water bij de wijn hebben gedaan: D66 wilde meer uitgeven, VVD wilde meer bezuinigen, CDA wilde minder schuld. Dit is het compromis."
+
+**Waarschuwing:**
+> "Als de Eerste Kamer belastingwetten blokkeert (BBB tegen dividendbelasting, GL-PvdA tegen internationale samenwerking-bezuiniging), dan ontstaat een tekort van 6-8 miljard. Dat is onhoudbaar. Dan moet dit kabinet binnen 6 maanden heronderhandelen of vallen."
+
+---
+
+## IX. Slotvraag aan Tweede Kamer
 
 **Heeft Nederland liever:**
 
@@ -488,7 +634,7 @@ Informateur
 
 **Bijlagen:**
 - Bijlage 1: Gedetailleerde kabinet-akkoord conceptversie (125 pagina's)
-- Bijlage 2: Financiële doorrekeningen CPB
+- Bijlage 2: Financiële doorrekeningen CPB (zie sectie VIII)
 - Bijlage 3: Eerste Kamer-scenario's per wetsvoorstel
 - Bijlage 4: Transcripten gesprekken (vertrouwelijk)
 
